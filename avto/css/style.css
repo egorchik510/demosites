@@ -448,6 +448,12 @@ ul {
 @media (max-width: 768px) {
     .header__inner {
         flex-wrap: wrap;
+        height: auto;
+        /* Разрешаем шапке растягиваться по высоте при открытом меню */
+        min-height: 70px;
+        /* Сохраняем минимальную высоту для мобильных */
+        padding-bottom: 10px;
+        /* Добавляем отступ, чтобы меню не прилипало к низу */
     }
 
     .products__grid {
@@ -458,6 +464,12 @@ ul {
     .nav {
         display: none;
         width: 100%;
+        background-color: #fff;
+        /* Гарантируем белый фон */
+        margin-top: 10px;
+        /* Отделяем меню от логотипа */
+        border-top: 1px solid #eee;
+        /* Красивая линия-разделитель */
     }
 
     .nav.active {
