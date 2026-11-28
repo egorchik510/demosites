@@ -99,12 +99,12 @@
                     <p>Замена амортизаторов, рычагов, шаровых опор.</p>
                 </div>
                 <div class="service-card">
-                    <i class="fas fa-tire"></i>
+                    <i class="fas fa-compact-disc"></i> <!-- Иконка колеса/диска -->
                     <h3>Шиномонтаж</h3>
                     <p>Сезонная смена шин, балансировка, правка дисков.</p>
                 </div>
                 <div class="service-card">
-                    <i class="fas fa-engine"></i>
+                    <i class="fas fa-fire"></i> <!-- Иконка двигателя/мотора -->
                     <h3>Ремонт двигателя</h3>
                     <p>Капитальный и текущий ремонт ДВС любой сложности.</p>
                 </div>
@@ -185,16 +185,14 @@
                 <p><i class="fas fa-envelope"></i> info@autotech51.ru</p>
                 <p><i class="fas fa-clock"></i> Ежедневно с 9:00 до 21:00</p>
 
-                <!-- Здесь можно разместить iframe Яндекс.Карт -->
+                <!-- Карта -->
                 <div class="map-placeholder" style="padding: 0; overflow: hidden;">
                     <iframe src="https://yandex.ru/map-widget/v1/?ol=biz&oid=122203544841&ll=37.291413%2C55.440478&z=16"
                         width="100%" height="100%" frameborder="0" style="border: none;"></iframe>
                 </div>
-
             </div>
 
-
-            <!-- Блок бронирования (Замена формы) -->
+            <!-- Блок бронирования -->
             <div class="booking" id="callback">
                 <div class="booking__icon">
                     <i class="fas fa-phone-volume"></i>
@@ -210,18 +208,19 @@
             </div>
         </div>
     </section>
+
     <!-- Подвал -->
     <footer class="footer">
         <div class="container footer__inner">
             <p>&copy; 2026 АвтоТехЦентр 51. Все права защищены.</p>
             <p>Мы работаем для вас с 2010 года.</p>
 
-            <!-- Ссылки на документы -->
+            <!-- Ссылки на документы (Открывают модальные окна) -->
             <div style="margin-top: 10px;">
-                <a href="privacy.html" style="text-decoration: underline; color: #888; margin: 0 10px;">Политика
+                <a href="#" id="open-privacy" style="text-decoration: underline; color: #888; margin: 0 10px;">Политика
                     конфиденциальности</a>
-                <a href="terms.html" style="text-decoration: underline; color: #888; margin: 0 10px;">Пользовательское
-                    соглашение</a>
+                <a href="#" id="open-terms"
+                    style="text-decoration: underline; color: #888; margin: 0 10px;">Пользовательское соглашение</a>
             </div>
 
             <!-- Реквизиты -->
@@ -242,11 +241,12 @@
     <div id="cookie-notice"
         style="position: fixed; bottom: 0; left: 0; width: 100%; background: #222; color: #fff; text-align: center; padding: 15px; z-index: 9999; display: none;">
         Мы используем файлы cookie для корректной работы сайта (карты Яндекса). Продолжая пользоваться сайтом, вы
-        соглашаетесь с <a href="privacy.html" style="color: #d62828; text-decoration: underline;">политикой
-            конфиденциальности</a>.
+        соглашаетесь с <a href="#" id="open-privacy-cookie"
+            style="color: #d62828; text-decoration: underline;">политикой конфиденциальности</a>.
         <button id="cookie-accept"
             style="margin-left: 15px; background: #d62828; color: white; border: none; padding: 5px 15px; cursor: pointer; border-radius: 4px;">Принять</button>
     </div>
+
     <!-- Модальное окно: Политика конфиденциальности -->
     <div id="privacy-modal" class="modal">
         <div class="modal-content">
@@ -290,6 +290,7 @@
             </div>
         </div>
     </div>
+
     <!-- СКРИПТ ДОЛЖЕН БЫТЬ ЗДЕСЬ (В САМОМ КОНЦЕ) -->
     <script src="js/script.js"></script>
 </body>
