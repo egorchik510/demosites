@@ -6,10 +6,29 @@
 }
 
 body {
+    /* Ваши старые стили... */
     font-family: 'Segoe UI', Roboto, Arial, sans-serif;
     line-height: 1.6;
     color: #222;
     background-color: #f8f9fa;
+
+    /* НОВОЕ: Запрет выделения текста */
+    -webkit-user-select: none;
+    /* Для Chrome, Safari, Opera */
+    -moz-user-select: none;
+    /* Для Firefox */
+    -ms-user-select: none;
+    /* Для IE/Edge */
+    user-select: none;
+    /* Стандарт */
+}
+
+/* НОВОЕ: Запрет перетаскивания картинок и кнопок */
+img,
+a {
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    /* Кнопки и ссылки продолжают работать */
 }
 
 .container {
